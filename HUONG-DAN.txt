@@ -1,0 +1,21 @@
+VÍ CỦA MÌNH — MVP
+
+Chạy trên máy Mac: mở Terminal tại thư mục repo, chạy python3 -m http.server 8080 --bind 127.0.0.1 rồi mở http://localhost:8080.
+Để cài trên iPhone và dùng ngoại tuyến, mở địa chỉ HTTPS của app bằng Safari > Chia sẻ > Thêm vào Màn hình chính > Mở dưới dạng ứng dụng web nếu có. Mở lần đầu khi có mạng. Xem README.md để biết cách xuất bản bằng GitHub Pages.
+
+Không có tài khoản, máy chủ giao dịch hay kết nối ngân hàng. Các ví không giới hạn phí. Số dư khởi đầu là 0: ghi một giao dịch thu nhập Khác để ghi số dư ban đầu. Chuyển nội bộ chỉ làm đổi số dư hai ví, không cộng vào chi tiêu. Có thể thêm ví Tiết kiệm và chuyển vào đó với phân loại Tiết kiệm.
+
+17 triệu được hiểu là tổng phân bổ tháng: tiết kiệm 3 triệu, nhà 7 triệu, trả góp 3 triệu, sinh hoạt 4 triệu. Mức chi là 14 triệu. Tiền tiết kiệm hiển thị là tổng chuyển được đánh dấu, chưa phải số dư tiết kiệm ròng.
+
+NHẬP TỪ NGÂN HÀNG
+PWA này không có quyền đọc thông báo của TPBank hoặc MoMo. Tài liệu Apple về Communication triggers mô tả Email và Message; không đủ cơ sở để hứa nhận nội dung push ngân hàng.
+https://support.apple.com/guide/shortcuts/apdd711f9dff/ios
+https://support.apple.com/guide/iphone/iphea86e5236/26/ios/26
+Đã đối chiếu tài liệu Apple ngày 30/11/2026. Chưa biết phiên bản iOS trên máy của bạn và chưa thử tự động hóa trên máy thật.
+
+Luồng đang hoạt động: lấy nội dung giao dịch có thể sao chép trong app ngân hàng/SMS, che số tài khoản và dữ liệu riêng tư, dán vào ô nhập, bấm Điền nháp, kiểm tra rồi Lưu. Không dán OTP hay thông tin đăng nhập. Bộ đọc chỉ thử số tiền có đơn vị VND/VNĐ; dấu chấm/phẩy được hiểu là phân cách hàng nghìn. Không tự lấy ngày, số dư hoặc nội dung giao dịch từ tin nhắn. Mẫu không rõ thì nhập tay.
+
+Shortcuts tùy chọn: tạo phím tắt với tác vụ Mở URL trỏ tới địa chỉ HTTPS của app. Có thể đặt trên màn hình chính. Nếu ngân hàng gửi SMS, kiểm tra Phím tắt > Tự động hóa > Tin nhắn trên chính iPhone, giới hạn người gửi ngân hàng và chuỗi biến động số dư. Chỉ dùng để nhắc mở app. Không chuyển toàn bộ SMS ra ngoài, không chọn tất cả người gửi. Nếu có Chạy ngay lập tức, thử bằng thông báo giao dịch không nhạy cảm; hành vi khi khóa máy tùy phiên bản. Bản MVP chưa có cầu nối tự ghi từ Shortcuts, không nhận SMS ở nền và không truyền nội dung giao dịch qua URL.
+
+SAO LƯU
+Xuất JSON định kỳ và trước khi đổi thiết bị. Dữ liệu Safari và bản trên màn hình chính có thể khác nhau; chọn một nơi để ghi chính. Nhập JSON gộp theo mã và nội dung giống hệt. Giao dịch cùng ngày/ví/số tiền sẽ cảnh báo trước khi lưu; hai giao dịch hợp lệ giống hệt cần đổi ghi chú. Bản sao JSON chứa dữ liệu chi tiêu dạng rõ; lưu trong nơi riêng tư.
